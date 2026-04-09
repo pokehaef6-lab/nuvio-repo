@@ -1,0 +1,111 @@
+{
+  "name": "Pokehaef6 Repo",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "pelisgo",
+      "name": "PelisGo",
+      "description": "Contenido de PelisGo y PelisHub en español",
+      "version": "1.0.0",
+      "author": "Custom",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pelisgo.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=pelisgo.com&sz=128",
+      "contentLanguage": [
+        "es"
+      ]
+    },
+    {
+      "id": "playhubmax",
+      "name": "PlayHubMax",
+      "description": "Streaming de PlayHubMax con múltiples servidores",
+      "version": "1.0.0",
+      "author": "Custom",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/playhubmax.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=playhubmax.com&sz=128",
+      "contentLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "id": "cinemacity",
+      "name": "CinemaCity",
+      "description": "CinemaCity (Multi-Language)",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cinemacity.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinema-city.pl&sz=128",
+      "contentLanguage": [
+        "es",
+        "en",
+        "pl"
+      ]
+    },
+    {
+      "id": "fuegocine",
+      "name": "FuegoCine",
+      "description": "Catálogo de FuegoCine con soporte para series y películas",
+      "version": "1.0.0",
+      "author": "Custom",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fueocine.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=fuegocine.com&sz=128",
+      "contentLanguage": [
+        "es"
+      ]
+    },
+    {
+      "id": "lamovie",
+      "name": "LaMovie",
+      "description": "Proveedor LaMovie con enlaces directos",
+      "version": "1.0.0",
+      "author": "Custom",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/lamovie.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=lamovie.app&sz=128",
+      "contentLanguage": [
+        "es"
+      ]
+    }
+  ]
+}
